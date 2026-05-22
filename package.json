@@ -16,7 +16,7 @@
   "dependencies": {
     "buefy": "latest",
     "es6-promise": "latest",
-    "js-cookie": "2.2.0",
+    "js-cookie": "3.0.7",
     "vue": "^2.5.2",
     "vue-router": "latest",
     "vuex": "latest",
